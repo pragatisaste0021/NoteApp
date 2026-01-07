@@ -74,11 +74,11 @@ A. Authentication
 
 
 B. Notes (Protected Routes)
-4. POST /api/notes → Create a note
+1. POST /api/notes → Create a note
 
-5. GET /api/notes → Get all notes of logged-in user
+2. GET /api/notes → Get all notes of logged-in user
 
-6. DELETE /api/notes/:id → Delete a note
+3. DELETE /api/notes/:id → Delete a note
 
 
 JWT token must be sent in headers:

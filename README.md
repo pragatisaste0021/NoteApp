@@ -39,7 +39,6 @@ The backend of the project is organized in a simple and clean way.
 - The `index.js` file is the entry point of the backend server.
 - Environment variables are managed using a `.env` file.
 
-This structure helps keep the code readable and easy to maintain.
 
 ## Environment Variables
 

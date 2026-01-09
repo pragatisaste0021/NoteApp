@@ -12,8 +12,11 @@ const verifyToken = (req, res, next) => {
             });
         }
 
+        // Extract token from Authentication header
+
         const token = authHeader.split(" ")[1];
 
+        // Verify the token using JWT SECRET KEY and attach user info to request
         const decoded = jwt.verify(token, process.env.JWT_SECRET_KEY);
 
         req.user = decoded;

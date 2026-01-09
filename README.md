@@ -55,8 +55,7 @@ The `.env` file is not pushed to GitHub.
 
 ## How to Run the Backend
 
-
-```VS Code
+## VS Code
 
 cd note-server
 npm run dev
@@ -64,7 +63,6 @@ npm run dev
 
 Server will start on:
 http://localhost:3001
-
 
 ## API Endpoints
 
@@ -138,7 +136,7 @@ All API calls are made using Axios.
 
 ## How to Run the Frontend
 
-```VS Code
+## VS Code
 cd client
 npm start
 
@@ -159,4 +157,3 @@ http://localhost:3000
 Important Note
 
 If the token is missing or invalid, the user is automatically redirected to the login page and cannot access the notes dashboard.
-
